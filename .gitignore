@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Local Database
+*.sqlite3
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings (like VSCode)
+.vscode/
+.idea/
+
+# Django project specific
+local_settings.py
+media/

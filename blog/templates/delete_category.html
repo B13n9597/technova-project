@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete {{ category.name }}</title>
+</head>
+<body>
+    <h1>Delete Category</h1>
+    
+    <div>
+        <h3>Are you sure you want to delete this category?</h3>
+        <p><strong>Name:</strong> {{ category.name }}</p>
+        <p><strong>Description:</strong> {{ category.description|default:"No description"|truncatechars:100 }}</p>
+    </div>
+    
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit">Yes, Delete Permanently</button>
+        <a href="{% url 'category_list_url' %}">No, Cancel</a>
+    </form>
+</body>
+</html>
